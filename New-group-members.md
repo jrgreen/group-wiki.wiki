@@ -1,5 +1,6 @@
 Information for new group members.
 
+### General
 All individuals conducting research in the group must have a valid UMB ID and an official research appointment with UMB.
 
 Please contact Ryan Fitzgerald regarding the appointment process and related paperwork well ahead of your anticipated date of arrival.
@@ -22,3 +23,19 @@ Once you have a Beacon Card, email Ryan Fitzgerald <[Ryan.Fitzgerald@umb.edu](ma
 If you are an international visitor, you should also plan on checking in with the International Student and Scholars Office (point of contact: Shaun Morgan <[Shaun.Morgan@umb.edu](mailto:Shaun.Morgan@umb.edu)>).
 
 Contact me about access to the group email list (<[green-theory-group@googlegroups.com](mailto:green-theory-group@googlegroups.com)>), the group calendar, mattermost (for research communication), and Zotero.
+
+### High-performance computing
+
+On campus, there are two [clusters](https://www.umb.edu/rc/hpc): chimera and gibbs
+
+Look [here](https://www.mghpcc.org/) for more information
+The Massachusetts Green High-Performance Computing Center (MGHPCC) is another resource
+
+To get an account, fill out the application [form](http://wiki.umassrc.org/wiki/index.php/Main_Page)
+
+Don't use the GHPCC as archival or backup storage
+
+Email [It-rc@umb.edu](mailto:It-rc@umb.edu) for help with software/configuration
+
+Copy Jason if there is a request that will need approval
+The IT Research Computing group runs training sessions
