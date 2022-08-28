@@ -8,3 +8,7 @@
 - [Novelist Cormac McCarthy’s tips on how to write a great science paper](https://www.nature.com/articles/d41586-019-02918-5) ([pdf](https://github.com/s/d41586-019-02918-5.pdf))
 - Whitesides’ group ([pdf](https://github.com/s/Whitesides_writing_res_paper.pdf))
 - [Weitz Lab](https://weitzlab.seas.harvard.edu/files/weitzlab/files/131.5_weitzlab_guide_to_good_paper_writing_10-2012.pdf) ([pdf](https://github.com/s/1315_weitzlab_guide_to_good_paper_writing_10-2012.pdf))
+
+### Travel
+- 22nd Annual Greater Boston Area Statistical Mechanics Meeting
+    - Held annually in October
