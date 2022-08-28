@@ -1,0 +1,1 @@
+[Mattermost](https://mattermost.com/) is an open source platform for collaboration and project management.
