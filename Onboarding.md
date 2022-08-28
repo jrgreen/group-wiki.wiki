@@ -1,1 +1,24 @@
 Information for new group members.
+
+All individuals conducting research in the group must have a valid UMB ID and an official research appointment with UMB.
+
+Please contact Ryan Fitzgerald regarding the appointment process and related paperwork well ahead of your anticipated date of arrival.
+
+Upon your arrival
+
+Once your research appointment begins (official start date on the offer letter) you’ll need to get your picture taken and receive your ID card.
+Information on getting a Beacon Card is [here](https://www.umb.edu/life_on_campus/beaconcard). Make sure you bring your driver’s license or passport with you to the ID office.
+
+Access to lab
+Once you have a Beacon Card, email Ryan Fitzgerald <[Ryan.Fitzgerald@umb.edu](mailto:Ryan.Fitzgerald@umb.edu)> (please cc me) the following information:
+
+- First and last name spelled correctly
+- UMB ID number printed on the front of their Beacon Card
+- Indicate whether: Undergraduate, Graduate, or Post Doc 
+- Confirm whether: Lab safety training is completed yet 
+- Requested access
+- End date of access      (e.g., My two main dates are 8/31/XX and 12/31/XX)
+
+If you are an international visitor, you should also plan on checking in with the International Student and Scholars Office (point of contact: Shaun Morgan <[Shaun.Morgan@umb.edu](mailto:Shaun.Morgan@umb.edu)>).
+
+Contact me about access to the group email list (<[green-theory-group@googlegroups.com](mailto:green-theory-group@googlegroups.com)>), the group calendar, mattermost (for research communication), and Zotero.
