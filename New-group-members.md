@@ -1,6 +1,6 @@
 Information for new group members.
 
-### General
+### Initial onboarding
 All individuals conducting research in the group must have a valid UMB ID and an official research appointment with UMB.
 
 Please contact Ryan Fitzgerald regarding the appointment process and related paperwork well ahead of your anticipated date of arrival.
