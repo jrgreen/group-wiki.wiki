@@ -2,7 +2,8 @@
 - [Tools: Zotero](https://www.zotero.org/)
 - [Tools: Git](https://git-scm.com/)
 - [Tools: GitHub](https://github.com/)
+    - [Cheatsheet](https://education.github.com/git-cheat-sheet-education.pdf)
 - [Tools: Jupyter notebook](https://jupyter.org/)
-
+---
 - [LanguageTool](https://languagetool.org/)
     - Grammar, style, and spell checker
