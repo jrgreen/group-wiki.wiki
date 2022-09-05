@@ -5,9 +5,8 @@
     - [Cheatsheet](https://education.github.com/git-cheat-sheet-education.pdf)
     - [A simple workflow for writing papers](https://rvprasad.medium.com/a-git-workflow-for-writing-papers-in-latex-4cfb31be4b06)
 - [Tools: Jupyter notebook](https://jupyter.org/)
----
-- [Mathpix](https://mathpix.com/)
+- [Tools: Mathpix](https://mathpix.com/)
     - Convert images and PDFs to LaTeX, DOCX, Overleaf, Markdown, Excel, ChemDraw and more
     - Easily convert pictures of a whiteboard or notebook pages into LaTeX/Markdown
-- [LanguageTool](https://languagetool.org/)
+- [Tools: LanguageTool](https://languagetool.org/)
     - Grammar, style, and spell checker
