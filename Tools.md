@@ -3,7 +3,7 @@
 - [Tools: Git](https://git-scm.com/)
 - [Tools: GitHub](https://github.com/)
     - [Cheatsheet](https://education.github.com/git-cheat-sheet-education.pdf)
-    - [A simple workflow for writing papers](https://rvprasad.medium.com/a-git-workflow-for-writing-papers-in-latex-4cfb31be4b06)
+    - [A simple git workflow for writing papers](https://rvprasad.medium.com/a-git-workflow-for-writing-papers-in-latex-4cfb31be4b06)
 - [Tools: Jupyter notebook](https://jupyter.org/)
 - [Tools: Mathpix](https://mathpix.com/)
     - Convert images and PDFs to LaTeX, DOCX, Overleaf, Markdown, Excel, ChemDraw and more
