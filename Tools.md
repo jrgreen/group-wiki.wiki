@@ -8,5 +8,6 @@
 ---
 - [Mathpix](https://mathpix.com/)
     - Convert images and PDFs to LaTeX, DOCX, Overleaf, Markdown, Excel, ChemDraw and more
+    - Easily convert pictures of a whiteboard or notebook pages into LaTeX/Markdown
 - [LanguageTool](https://languagetool.org/)
     - Grammar, style, and spell checker
