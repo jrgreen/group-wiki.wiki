@@ -2,7 +2,7 @@
 
 - Scientific colormaps: http://www.fabiocrameri.ch/colourmaps.php
 - LaTeX advice: https://github.com/dspinellis/latex-advice
-'''
+```
 \documentclass[prl,aps,reprint,noshowpacs,superscriptaddress,floatfix,letterpaper,longbibliography]{revtex4-2}
 \usepackage{amsmath,amssymb,amsbsy,amsfonts,amsthm,bbm,bm,mathtools,mathrsfs}
 \usepackage{color}
@@ -20,8 +20,7 @@
 \usepackage{comment}
 \usepackage{import}
 \usepackage[english]{babel}
-
-'''
+```
 ### Scientific writing
 
 - [Novelist Cormac McCarthy’s tips on how to write a great science paper](https://www.nature.com/articles/d41586-019-02918-5) ([pdf](https://github.com/s/d41586-019-02918-5.pdf))
