@@ -26,7 +26,7 @@ Copy and paste the lines below in a LaTex editor of your choice and start writin
 \begin{document}
 \title{Paper title here} 
 	
-\author{Author name}
+\author{Author's name}
 \author{Jason~R.~Green}
 \email[]{jason.green@umb.edu}
 \affiliation{Department of Chemistry,\
