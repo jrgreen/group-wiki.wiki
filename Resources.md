@@ -20,6 +20,39 @@
 \usepackage{comment}
 \usepackage{import}
 \usepackage[english]{babel}
+\begin{document}
+	
+	\title{Paper title here} 
+	
+	\author{Author name}
+	\author{Jason~R.~Green}
+	\email[]{jason.green@umb.edu}
+	\affiliation{Department of Chemistry,\
+		University of Massachusetts Boston,\
+		Boston, MA 02125
+	}
+	\affiliation{Department of Physics,\
+		University of Massachusetts Boston,\
+		Boston, MA 02125
+	}
+	\date{\today}
+	
+	\begin{abstract}	
+		Abstract goes here.
+	\end{abstract}
+\maketitle
+
+\section{Introduction}
+
+Introduction here
+\section{Results}
+
+Placeholder for results
+\section{Conclusions}
+
+Conclude the paper
+
+\end{document}
 ```
 ### Scientific writing
 
