@@ -18,7 +18,7 @@ Once you have a Beacon Card, email Ryan Fitzgerald <[Ryan.Fitzgerald@umb.edu](ma
 - Indicate whether: Undergraduate, Graduate, or Post Doc 
 - Confirm whether: Lab safety training is completed yet 
 - Requested access
-- End date of access      (e.g., My two main dates are 8/31/XX and 12/31/XX)
+- End date of access    (e.g., My two main dates are 8/31/XX and 12/31/XX)
 
 If you are an international visitor, you should also plan on checking in with the International Student and Scholars Office (point of contact: Shaun Morgan <[Shaun.Morgan@umb.edu](mailto:Shaun.Morgan@umb.edu)>).
 
