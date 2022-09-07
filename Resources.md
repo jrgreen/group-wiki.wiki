@@ -34,6 +34,7 @@ Copy and paste the lines below in a LaTex editor of your choice and start writin
 University of Massachusetts Boston,\
 Boston, MA 02125
 }
+
 \affiliation{Department of Physics,\
 University of Massachusetts Boston,\
 Boston, MA 02125
