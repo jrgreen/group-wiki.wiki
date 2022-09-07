@@ -2,6 +2,8 @@
 
 - Scientific colormaps: http://www.fabiocrameri.ch/colourmaps.php
 - LaTeX advice: https://github.com/dspinellis/latex-advice
+### A sample paper
+***
 ```
 \documentclass[prl,aps,reprint,noshowpacs,superscriptaddress,floatfix,letterpaper,longbibliography]{revtex4-2}
 \usepackage{amsmath,amssymb,amsbsy,amsfonts,amsthm,bbm,bm,mathtools,mathrsfs}
@@ -21,25 +23,24 @@
 \usepackage{import}
 \usepackage[english]{babel}
 \begin{document}
+\title{Paper title here} 
 	
-	\title{Paper title here} 
-	
-	\author{Author name}
-	\author{Jason~R.~Green}
-	\email[]{jason.green@umb.edu}
-	\affiliation{Department of Chemistry,\
-		University of Massachusetts Boston,\
-		Boston, MA 02125
+\author{Author name}
+\author{Jason~R.~Green}
+\email[]{jason.green@umb.edu}
+\affiliation{Department of Chemistry,\
+University of Massachusetts Boston,\
+Boston, MA 02125
+}
+\affiliation{Department of Physics,\
+University of Massachusetts Boston,\
+Boston, MA 02125
 	}
-	\affiliation{Department of Physics,\
-		University of Massachusetts Boston,\
-		Boston, MA 02125
-	}
-	\date{\today}
+\date{\today}
 	
-	\begin{abstract}	
-		Abstract goes here.
-	\end{abstract}
+\begin{abstract}	
+Abstract goes here.
+\end{abstract}
 \maketitle
 
 \section{Introduction}
@@ -54,6 +55,8 @@ Conclude the paper
 
 \end{document}
 ```
+***
+
 ### Scientific writing
 
 - [Novelist Cormac McCarthy’s tips on how to write a great science paper](https://www.nature.com/articles/d41586-019-02918-5) ([pdf](https://github.com/s/d41586-019-02918-5.pdf))
