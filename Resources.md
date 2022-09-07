@@ -23,6 +23,7 @@ Copy and paste the lines below in a LaTex editor of your choice and start writin
 \usepackage{comment}
 \usepackage{import}
 \usepackage[english]{babel}
+
 \begin{document}
 \title{Paper title here} 
 	
