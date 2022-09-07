@@ -1,5 +1,3 @@
-Welcome to our group wiki!
-
-The wiki is a place to store information about group operations, administrative information, and research tools.
+Welcome to our group wiki! The wiki is a place to store information about group operations, administrative information, and research tools.
 
 It can be cloned and edited locally or edited with the WYSIWYG editor in your browser. For information about editing GitHub Wikis, see the documentation [here](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis).
