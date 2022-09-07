@@ -3,6 +3,7 @@
 - Scientific colormaps: http://www.fabiocrameri.ch/colourmaps.php
 - LaTeX advice: https://github.com/dspinellis/latex-advice
 ### A sample paper
+Copy and paste the lines below in a LaTex editor of your choice and start writing your paper. 
 ***
 ```
 \documentclass[prl,aps,reprint,noshowpacs,superscriptaddress,floatfix,letterpaper,longbibliography]{revtex4-2}
@@ -55,8 +56,6 @@ Conclude the paper
 
 \end{document}
 ```
-***
-
 ### Scientific writing
 
 - [Novelist Cormac McCarthy’s tips on how to write a great science paper](https://www.nature.com/articles/d41586-019-02918-5) ([pdf](https://github.com/s/d41586-019-02918-5.pdf))
