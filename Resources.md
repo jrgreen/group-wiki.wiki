@@ -2,6 +2,8 @@
 
 - Scientific colormaps: http://www.fabiocrameri.ch/colourmaps.php
 - LaTeX advice: https://github.com/dspinellis/latex-advice
+- How we assign credit for contributions to papers: https://credit.niso.org/
+
 ### A sample paper
 Copy and paste the lines below in a LaTex editor of your choice and start writing your paper. 
 ***
@@ -64,6 +66,3 @@ Conclude the paper
 - Whitesides’ group ([pdf](https://github.com/s/Whitesides_writing_res_paper.pdf))
 - [Weitz Lab](https://weitzlab.seas.harvard.edu/files/weitzlab/files/131.5_weitzlab_guide_to_good_paper_writing_10-2012.pdf) ([pdf](https://github.com/s/1315_weitzlab_guide_to_good_paper_writing_10-2012.pdf))
 
-### Travel
-- 22nd Annual Greater Boston Area Statistical Mechanics Meeting
-    - Held annually in October
