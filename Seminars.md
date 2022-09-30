@@ -4,3 +4,8 @@
 
 * 22nd Annual Greater Boston Area Statistical Mechanics Meeting
     - Held annually in October
+
+* American Physical Society, March meeting
+    - Abstract submission window: August-October
+
+* American Chemical Socity
