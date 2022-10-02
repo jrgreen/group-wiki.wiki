@@ -1,0 +1,5 @@
+Each semester, we often aim to have everyone do one "research update" and, time permitting, one "literature talk".
+
+**Research talks** need not be formal (or even have polished slides). They can describe a project (research question, background, initial steps) or even just be a discussion of a problem where you are stuck. We'll block off an hour. Aim for 30 minutes.
+
+**Literature talks** would ideally be on recent literature, say, papers in the last 5 years. The aim will be to summarize the work, why it's important, an explanation of the main problem/contribution. I'm happy to discuss the paper in advance. Ideally, the paper will be posted on Mattermost _one week_ in advance, so others have time to read it. For first year students, this will be a way to get you started on the literature seminars you'll have to present to the department in the spring.
