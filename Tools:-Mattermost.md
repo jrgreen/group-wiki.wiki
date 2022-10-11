@@ -9,9 +9,9 @@ There are a few steps needed to connect a Mattermost channel with a Github repo.
 1. Go to the "Settings" page for your Github repo.
 2. On the left panel, click on "Webhook" and then hit "Add webhook".
 3. In the box for "Payload URL", copy https://greengroup.cloud.mattermost.com/plugins/github/webhook
-4. Content type is appliacation/json
+4. Content type: appliacation/json
 5. Secret: Get it from Jason.
-6. Select "Just the push event".
+6. Select: "Just the push event"
 7. Add/Save this webhook.
 
 ### Connect to your Mattermost channel
