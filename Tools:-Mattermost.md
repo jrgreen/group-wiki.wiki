@@ -15,8 +15,8 @@ There are a few steps needed to connect a Mattermost channel with a Github repo.
 7. Add/Save this webhook.
 
 ### Connect to your Mattermost channel
-1. Connect your github account to the channel: `/github connect private`
-2. Accept the connection to github when prompted. To verify, enter `/github me` and your account name will appear if your account is successfully connected.
-3. Go back to the channel and enter : `/github subscriptions add owner/repo pushes ` . Here your github account name replaces "owner" and the repo name goes for "repo".
+1. Connect your Github account to the channel: `/github connect private`
+2. Accept the connection to Github when prompted. To verify, enter `/github me` and your account name will appear if your account is successfully connected.
+3. Go back to the channel and enter : `/github subscriptions add owner/repo pushes` . Here your Github account name replaces "owner" and the repo name goes for "repo".
 
 You are all set. Test if your channel gets a notification when some new edits are pushed in the repo.
