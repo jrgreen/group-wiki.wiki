@@ -5,6 +5,7 @@
     - [Cheatsheet](https://education.github.com/git-cheat-sheet-education.pdf)
     - [A simple git workflow for writing papers](https://rvprasad.medium.com/a-git-workflow-for-writing-papers-in-latex-4cfb31be4b06)
 - [Tools: Jupyter notebook](https://jupyter.org/)
+    - [cite2c](https://github.com/takluyver/cite2c) - a package to include citations from Zotero directly in jupyter notebooks
 - [Tools: Matplotlib color](https://www.w3schools.com/colors/colors_picker.asp)
 - [Tools: Mathpix](https://mathpix.com/)
     - Convert images and PDFs to LaTeX, DOCX, Overleaf, Markdown, Excel, ChemDraw and more
