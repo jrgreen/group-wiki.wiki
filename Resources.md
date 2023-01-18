@@ -68,8 +68,10 @@ Conclude the paper
 
 ### Gibbs
 - [Sample Job Script](https://www.umb.edu/rc/hpc/gibbs/gibbs_scripts)
-- To specify job script to run on a particular node, in Job Script (the .sh file) add this directive: #SBATCH --nodelist=node_name (e.g. #SBATCH --nodelist=gibbs16)
-- To specify job script to run with a particular partition add this directive to the Job Script (the .sh file): #SBATCH --gres=gpu:partition_name:number_of_GPUS (e.g. #SBATCH --gres=gpu:GTX980:4)
+- To specify job script to run on a particular node, in Job Script (the .sh file) add this directive: 
+#SBATCH --nodelist=node_name (e.g. #SBATCH --nodelist=gibbs16)
+- To specify job script to run with a particular partition add this directive to the Job Script (the .sh file): 
+#SBATCH --gres=gpu:partition_name:number_of_GPUS (e.g. #SBATCH --gres=gpu:GTX980:4)
 - To list all nodes, node names and their statuses run this command on the command line: sinfo
 - For other commands such as stopping jobs or analyzing past jobs see [University of Colorado Boulder's Page on Slurm Commands](https://curc.readthedocs.io/en/latest/running-jobs/slurm-commands.html)
-- Gibbs uses Slurm to manage the GPUs, if your problem is not solved with the above advice, try searching for the Slurm section of Stack Overflow.
+- Gibbs uses Slurm to manage the GPUs, if your problem is not solved with the above advice, try searching for your problem with a keyword of Slurm on Stack Overflow or Google.
