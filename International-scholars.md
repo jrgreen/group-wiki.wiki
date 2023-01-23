@@ -1,6 +1,6 @@
 Information copied from [here](https://isss.utah.edu/forms-publications/documents/j-1-scholar-ds-2019-extension-policy-guide.pdf) and [here](https://internationaloffice.berkeley.edu/immigration/ds2019).
 
-### What is DS2019 document?
+### What is the DS2019 document?
 
 The DS-2019 is a multi-purpose document issued by a U.S. government-approved institution (or organization) certifying that your admission into a program has been accepted and that you have demonstrated sufficient financial resources to stay in the U.S. for the length of the DS-2019 form. The DS-2019 is officially titled the "Certificate of Eligibility" because with it, you are "eligible" to apply for a J-1 visa at a U.S. embassy or consulate abroad. Your spouse or children will also each need their own DS-2019 to obtain J-2 dependent status, if desired.
 
