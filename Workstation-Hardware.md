@@ -1,0 +1,10 @@
+
+| Person       | hostname  | Operating System       | ubuntu-drivers devices | lsb_release -a | 
+|--------------|-----------|------------------------|------------------------|----------------|
+| Walter       | clausius  |    Ubuntu 22.04.1 LTS  | NVIDIA GeForce GTX 980 |                |
+| Aishani      | mann      |    Ubuntu 20.04.5 LTS  | NVIDIA GeForce GTX 980 |                |
+| Sepideh      |           |                        |                        |                |
+| Tae          |           |                        |                        |                |
+| Swet         |           |                        |                        |                |
+| Erez         |           |                        |                        |                |
+| Mohamed      |           |                        |                        |                |
