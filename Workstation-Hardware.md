@@ -5,6 +5,6 @@
 | Aishani      | mann      |    Ubuntu 20.04.5 LTS  | NVIDIA GeForce GTX 980 |                |
 | Sepideh      |           |                        |                        |                |
 | Tae          |           |                        |                        |                |
-| Swet         | boltz     |    Ubuntu 20.04.5 LTS  |                        |                |
+| Swet         | boltz     |    Ubuntu 20.04.5 LTS  | NVIDIA GeForce GTX 780 |                |
 | Erez         |           |                        |                        |                |
 | Mohamed      |           |                        |                        |                |
