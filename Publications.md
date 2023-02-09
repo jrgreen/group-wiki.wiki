@@ -8,7 +8,7 @@ Every author should have a network of colleagues and key people in their field w
 - **Update your profile** on professional and academic networking sites (such as LinkedIn, ResearchGate and Mendeley) with a link to your published article (please do not post the actual published article)
 - **Update your institutional/departmental homepage** and research group website with a link to your paper
 - **Contact your institution’s press office** with a summary of your paper and ask for advice about promoting it to the media
-- **Write a lay summary of your paper (with a link to the full version) and send to blogs in your subject area
+- **Write a lay summary** of your paper (with a link to the full version) and send to blogs in your subject area
 - **Produce a video abstract** giving an accessible introduction to your article (this can help to encourage people to read your paper)
 - **Use a service** like [Kudos](http://www.growkudos.com/) to help more people find and understand your work
 - **Mention your publication at conferences** when giving presentations, and have copies to hand out to colleagues
