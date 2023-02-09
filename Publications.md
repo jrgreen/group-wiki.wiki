@@ -1,5 +1,5 @@
 ### Promoting work
-_Suggestions from [IOP}(https://publishingsupport.iopscience.iop.org/questions/after-publication/)_
+_Suggestions from [IOP](https://publishingsupport.iopscience.iop.org/questions/after-publication/)_
 
 Every author should have a network of colleagues and key people in their field who they would like to read their work. This is what we recommend that you do to help your paper to be found, read and cited by your peers:
 
