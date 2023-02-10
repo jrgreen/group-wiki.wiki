@@ -40,3 +40,22 @@ The official Linux tutorial is pretty long so I recorded the exact sequence of c
 </ol>`
 
 If you have a Windows, you probably cannot follow those steps and will probably have to go to their [Official Windows Installation Guide](https://docs.nvidia.com/cuda/cuda-installation-guide-microsoft-windows/index.html) or their Mac Installation guide which I cannot find.
+
+- [Tools: Cunumeric/Legate](https://developer.nvidia.com/blog/accelerating-python-applications-with-cunumeric-and-legate/)<br>
+   A library in Python that makes all the numpy functions work faster.<br>
+   Here are the exact commands I ran to get it to work:
+`<ol>
+	<li>First you need to follow the steps above to isntall CUDA.</li>
+
+	<li><a href="https://edu.itp.phys.ethz.ch/hs12/programming_techniques/openmpi.pdf#:~:text=Con%0Cgure%2C%20compile%20and%20install%20by%20executing%20the%20following,allcommand%20withmake%20-j4%20all%28this%20will%20compile%20using%204cores%29.">
+	Install OpenMPI</a></li>
+
+    <li><a href="https://doc.rust-lang.org/book/ch01-01-installation.html">Install Rust</a></li>
+
+	<li>Run this: <a href="https://docs.nvidia.com/deeplearning/nccl/install-guide/index.html">sudo apt install libnccl2 libnccl-dev</a></li>
+
+	<li><a href="https://developer.nvidia.com/blog/accelerating-python-applications-with-cunumeric-and-legate/">
+	Follow all the steps in "Multinode installation and execution"
+	</a></li>
+
+</ol>`
