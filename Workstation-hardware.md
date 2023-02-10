@@ -6,5 +6,5 @@
 | Sepideh      |                    |                        |                        |                      |
 | Tae          |                    |                        |                        |                      |
 | Swet         | boltz              |   Ubuntu 20.04.5 LTS   | NVIDIA GeForce GTX 780 |                      |
-| Erez         |                    |                        |                        |                      |
+| Erez         | Fisher             |   Win 10 64-bit        | NVIDIA GeForce GTX 980 |                      |
 | Mohamed      |                    |                        |                        |                      |
