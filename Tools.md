@@ -12,10 +12,9 @@
     - Easily convert pictures of a whiteboard or notebook pages into LaTeX/Markdown
 - [Tools: LanguageTool](https://languagetool.org/)
     - Grammar, style, and spell checker
-- [Tools: CUDA](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html)
-CUDA makes your code faster by splitting up the tasks to different computers.
-Here are instructions to set it up on a Linux PC with NVIDIA GPUs.
-<ol>
+- [Tools: CUDA (Official Linux Tutorial)](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html)<br>
+The official Linux tutorial is pretty long so I recorded the exact sequence of commands I ran on my workstation PC in order to get CUDA installed.
+`<ol>
 
 	<li><a href="https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=22.04&target_type=deb_network">
 	wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-keyring_1.0-1_all.deb<br>
@@ -36,7 +35,8 @@ Here are instructions to set it up on a Linux PC with NVIDIA GPUs.
 	<li>sudo apt-get -y install cuda</li>
 	
 	<li>
-	<a href=""></a>
-	
+	nvcc --version (if you see something about the CUDA Compiler, it means you installed it)
 	</li>
-</ol>
+</ol>`
+
+If you have a Windows, you probably cannot follow those steps and will probably have to go to their [Official Windows Installation Guide](https://docs.nvidia.com/cuda/cuda-installation-guide-microsoft-windows/index.html) or their Mac Installation guide which I cannot find.
