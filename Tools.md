@@ -47,11 +47,10 @@ The official Linux tutorial is pretty long so I recorded the exact sequence of c
 
 	<li><a href="https://edu.itp.phys.ethz.ch/hs12/programming_techniques/openmpi.pdf#:~:text=Con%0Cgure%2C%20compile%20and%20install%20by%20executing%20the%20following,allcommand%20withmake%20-j4%20all%28this%20will%20compile%20using%204cores%29.">
 	Install OpenMPI</a></li>
-        <li><a href="https://doc.rust-lang.org/book/ch01-01-installation.html"> Install Rust </a></li>
-        <li>Run this: <a href="https://docs.nvidia.com/deeplearning/nccl/install-guide/index.html">sudo apt install libnccl2 libnccl-dev</a></li>
-        <li>pip install --ignore-installed daal==2021.4.0</li>
         <li><a href="https://developer.nvidia.com/blog/accelerating-python-applications-with-cunumeric-and-legate/">
-	Follow all the steps in "Multinode installation and execution"
+	Follow steps 1 - 2 in "Multinode installation and execution"
 	</a></li>
+        <li>After step 2, run command "conda activate legate" (the tutorial forgot to tell you to switch to that environment you just created)</li>
+        <li>Continue running steps 3-4</li>
 
 </ol>`
