@@ -51,6 +51,6 @@ The official Linux tutorial is pretty long so I recorded the exact sequence of c
 	Follow steps 1 - 2 in "Multinode installation and execution"
 	</a></li>
         <li>After step 2, run command "conda activate legate" (the tutorial forgot to tell you to switch to that environment you just created)</li>
-        <li>Continue running steps 3-4</li>
+        <li>Continue running steps 3-4 from the "Multinode installation and execution" tutorial above</li>
 
 </ol>`
