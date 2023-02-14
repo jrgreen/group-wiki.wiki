@@ -4,7 +4,7 @@
 | Walter       | clausius           |   Ubuntu 22.04.1 LTS   | NVIDIA GeForce GTX 980 |Ubuntu22.04.1LTS;jammy|
 | Aishani      | mann               |   Ubuntu 20.04.5 LTS   | NVIDIA GeForce GTX 780 |                      |
 | Sepideh      |                    |                        |                        |                      |
-| Tae          |                    |                        |                        |                      |
+| Tae          | krylov             |   Ubuntu 20.04.4 LTS   | NVIDIA GeForce GTX 670 |                      |
 | Swet         | boltz              |   Ubuntu 20.04.5 LTS   | NVIDIA GeForce GTX 780 |                      |
 | Erez         | Fisher             |   Win 10 64-bit        | NVIDIA GeForce GTX 980 |                      |
 | Mohamed      |                    |                        |                        |                      |
