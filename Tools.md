@@ -43,14 +43,11 @@ The official Linux tutorial is pretty long so I recorded the exact sequence of c
    A library in Python that makes all the numpy functions work faster.<br>
    Here are the exact commands I ran to get it to work:
 `<ol>
-	<li>First you need to follow the steps above to isntall CUDA.</li>
-
-	<li><a href="https://edu.itp.phys.ethz.ch/hs12/programming_techniques/openmpi.pdf#:~:text=Con%0Cgure%2C%20compile%20and%20install%20by%20executing%20the%20following,allcommand%20withmake%20-j4%20all%28this%20will%20compile%20using%204cores%29.">
-	Install OpenMPI</a></li>
-        <li><a href="https://developer.nvidia.com/blog/accelerating-python-applications-with-cunumeric-and-legate/">
-	Follow steps 1 - 2 in "Multinode installation and execution"
-	</a></li>
-        <li>After step 2, run command "conda activate legate" (the tutorial forgot to tell you to switch to that environment you just created)</li>
-        <li>Continue running steps 3-4 from the "Multinode installation and execution" tutorial above</li>
-
+        <li><a href="https://github.com/nv-legate/cunumeric">The Cunumeric Repo Link</a></li>
+	In your terminal, create a new environment with any name you want (I called it simulations just replace that word with your desired new environment name) and include the packages numpy, legate and cunumeric:
+        ````
+        conda create -n simulations -c nvidia -c conda-forge -c legate numpy cunumeric
+        ````
+	<li><a href="https://github.com/nv-legate/cunumeric/issues">Ask a Question on Cunumeric Issues Page</a></li>
+        
 </ol>`
