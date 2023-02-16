@@ -63,6 +63,8 @@ If it is said something like:
 The following packages have unmet dependencies:
  linux-modules-nvidia-525-5.19.0-32-generic : Depends: nvidia-kernel-common-525 (<= 525.78.01-1) but 525.85.12-0ubuntu1 is to be installed
 ````
+It means that **nvidia-kernel-common-525** has many versions.  The computer wants the version **(<= 525.78.01-1)** but the current version you have
+is **525.85.12-0ubuntu1**.
 Go to this link [Ubuntu Nvidia Kernel Problem](https://askubuntu.com/questions/1436506/how-to-resolve-unmet-dependencies-error-when-upgrading-depends-nvidia-kernel-c)
 
 * Disabling Secure Boot
