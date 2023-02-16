@@ -19,64 +19,31 @@
 The official Linux tutorial is pretty long so I recorded the exact sequence of commands I ran on my workstation PC in order to get CUDA installed.
 
 
-- [Downloading CUDA](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=22.04&target_type=deb_local)
-````
-wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-ubuntu2204.pin
-sudo mv cuda-ubuntu2204.pin /etc/apt/preferences.d/cuda-repository-pin-600
-wget https://developer.download.nvidia.com/compute/cuda/12.0.1/local_installers/cuda-repo-ubuntu2204-12-0-local_12.0.1-525.85.12-1_amd64.deb
-sudo dpkg -i cuda-repo-ubuntu2204-12-0-local_12.0.1-525.85.12-1_amd64.deb
-sudo cp /var/cuda-repo-ubuntu2204-12-0-local/cuda-*-keyring.gpg /usr/share/keyrings/
-sudo apt-get update
-sudo apt-get -y install cuda
-nano ~/.bashrc (will open up an editor)
-Add these two lines to bottom of the file:
-export PATH=/usr/local/cuda-12.0/bin${PATH:+:${PATH}}
-export LD_LIBRARY_PATH=/usr/local/cuda-12.0/lib64\
-                         ${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
-sudo reboot
-nvcc --version (if it shows CUDA 12.0 or something like it, it worked)
-nvidia-smi (if it shows a table of your processor info it worked)
-````
+- [Installing CUDA](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=22.04&target_type=deb_local)
+     ````
+     wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-ubuntu2204.pin
+     sudo mv cuda-ubuntu2204.pin /etc/apt/preferences.d/cuda-repository-pin-600
+     wget https://developer.download.nvidia.com/compute/cuda/12.0.1/local_installers/cuda-repo-ubuntu2204-12-0-local_12.0.1-525.85.12-1_amd64.deb
+     sudo dpkg -i cuda-repo-ubuntu2204-12-0-local_12.0.1-525.85.12-1_amd64.deb
+     sudo cp /var/cuda-repo-ubuntu2204-12-0-local/cuda-*-keyring.gpg /usr/share/keyrings/
+     sudo apt-get update
+     sudo apt-get -y install cuda
+     nano ~/.bashrc (will open up an editor)
+     Add these two export lines to bottom of the file:
+     export PATH=/usr/local/cuda-12.0/bin${PATH:+:${PATH}}
+     export LD_LIBRARY_PATH=/usr/local/cuda-12.0/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
+     (Click Control O and Control X to exit the editor and return to command line)
+     sudo reboot
+     nvcc --version (if it shows CUDA 12.0 or something like it, it worked)
+     nvidia-smi (if it shows a table of your processor info it worked)
+     ````
+- Uninstalling CUDA: You may want to uninstall/reinstall if you run into errors during the install.  Here is the code to do a complete uninstall:
+     ````
+     sudo apt-get --purge remove "*cublas*" "cuda*" "nsight*" 
+     sudo apt-get --purge remove "*nvidia*"
+     ````
+     - If a reinstall did not work, you may want to disable secure boot.
 
-
-- [Installing a Dependency libnvidia](https://ubuntu.pkgs.org/22.04/cuda-amd64/libnvidia-gl-450_450.216.04-0ubuntu1_amd64.deb.html#howto)
-````
-sudo apt-get update
-sudo apt-get install libnvidia-gl-450 (this part will give you an error)
-sudo apt --fix-broken install</li>
-sudo apt-get install libnvidia-gl-450</li>
-sudo apt-get -y install cuda</li>
-nvcc --version (if you see something about the CUDA Compiler, it means you installed it)
-nvidia-smi
-````
-        
-         If you were unable to run nvidia-smi, try these commands to reinstall your nvidia driver:
-        
-        
-
-
-````
-        sudo apt-get remove --purge '^nvidia-.*'
-        sudo apt-get install ubuntu-desktop
-        sudo apt-get --purge remove "*cublas*" "cuda*"
-        sudo apt-get --purge remove "*nvidia*"
-        sudo add-apt-repository --remove ppa:graphics-drivers/ppa
-        sudo rm /etc/X11/xorg.conf
-        sudo apt autoremove
-        sudo reboot
-        Then you need to disable secure boot which is instructed below.
-        sudo ubuntu-drivers devices
-        sudo ubuntu-drivers autoinstall
-        sudo reboot
-````
-If it is said something like:
-````
-The following packages have unmet dependencies:
- linux-modules-nvidia-525-5.19.0-32-generic : Depends: nvidia-kernel-common-525 (<= 525.78.01-1) but 525.85.12-0ubuntu1 is to be installed
-````
-It means that **nvidia-kernel-common-525** has many versions.  The computer wants the version **(<= 525.78.01-1)** but the current version you have
-is **525.85.12-0ubuntu1**.
-Go to this link [Ubuntu Nvidia Kernel Problem](https://askubuntu.com/questions/1436506/how-to-resolve-unmet-dependencies-error-when-upgrading-depends-nvidia-kernel-c)
 
 * Disabling Secure Boot
     * Restart computer and while it is restarting keep clicking F2 or Del or f12 until it enters the BIOs screen
