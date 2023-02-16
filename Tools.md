@@ -68,7 +68,7 @@ The official Linux tutorial is pretty long so I recorded the exact sequence of c
     B = cp.random.random((10000,10000))
     #this block below is where we use GPUs
     with cp.cuda.Device(0): #use the first GPU you have
-        C=A@B #perform matrix multiplication    
+        C=A@B #perform matrix multiplication with your GPU   
     ````
 - [Tools: Cunumeric/Legate](https://developer.nvidia.com/blog/accelerating-python-applications-with-cunumeric-and-legate/)<br>
    A library in Python that makes all the numpy functions work faster.<br>
