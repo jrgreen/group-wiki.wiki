@@ -44,7 +44,6 @@ The official Linux tutorial is pretty long so I recorded the exact sequence of c
      ````
      - If a reinstall did not work, you may want to disable secure boot.
 
-
 * Disabling Secure Boot
     * Restart computer and while it is restarting keep clicking F2 or Del or f12 until it enters the BIOs screen
     * Find the Secure Boot Option and Disable it
@@ -52,6 +51,25 @@ The official Linux tutorial is pretty long so I recorded the exact sequence of c
     * If you still you cant click it, go to **Key Management** and **Delete PK**
     * If you still cant click it, you need to find out how to disable Secure Boot
     * Hit F10 and exit once you disabled Secure Boot 
+
+- [Tools: CuPy](https://docs.cupy.dev/en/stable/user_guide/basic.html) Makes your numpy code faster if your computer has CUDA installed.
+    - Try to install it in an existing conda environment first:
+    ````
+    conda install -c conda-forge cupy
+    ````
+    - If that does not work, create a new environment just for CuPy:
+    ````
+    conda create -n my_cupy_environment -c conda-forge numpy cupy     
+    ````
+    - Then in a Python script you can use the power of GPU to do matrix computations (e.g. Matrix Multiplication)
+    ````
+    import cupy as cp
+    A = cp.random.random((1000,1000))
+    B = cp.random.random((1000,1000))
+    #this block below is where we use GPUs
+    with cp.cuda.Device(0): #use the first GPU you have
+        C=A@B #perform matrix multiplication    
+    ````
 - [Tools: Cunumeric/Legate](https://developer.nvidia.com/blog/accelerating-python-applications-with-cunumeric-and-legate/)<br>
    A library in Python that makes all the numpy functions work faster.<br>
    Here are the exact commands I ran to get it to work:
