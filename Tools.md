@@ -64,8 +64,8 @@ The official Linux tutorial is pretty long so I recorded the exact sequence of c
     - Then in a Python script you can use the power of GPU to do matrix computations (e.g. Matrix Multiplication)
     ````
     import cupy as cp
-    A = cp.random.random((1000,1000))
-    B = cp.random.random((1000,1000))
+    A = cp.random.random((10000,10000))
+    B = cp.random.random((10000,10000))
     #this block below is where we use GPUs
     with cp.cuda.Device(0): #use the first GPU you have
         C=A@B #perform matrix multiplication    
