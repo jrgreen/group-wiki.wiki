@@ -28,6 +28,14 @@ sudo dpkg -i cuda-repo-ubuntu2204-12-0-local_12.0.1-525.85.12-1_amd64.deb
 sudo cp /var/cuda-repo-ubuntu2204-12-0-local/cuda-*-keyring.gpg /usr/share/keyrings/
 sudo apt-get update
 sudo apt-get -y install cuda
+nano ~/.bashrc (will open up an editor)
+Add these two lines to bottom of the file:
+export PATH=/usr/local/cuda-12.0/bin${PATH:+:${PATH}}
+export LD_LIBRARY_PATH=/usr/local/cuda-12.0/lib64\
+                         ${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
+sudo reboot
+nvcc --version (if it shows CUDA 12.0 or something like it, it worked)
+nvidia-smi (if it shows a table of your processor info it worked)
 ````
 
 
