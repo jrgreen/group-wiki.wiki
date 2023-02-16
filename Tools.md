@@ -14,7 +14,7 @@
     - Grammar, style, and spell checker
 - [Tools: UNIX Cheat Sheet](https://swcarpentry.github.io/shell-novice/)
 - [Tools: APT](https://blog.packagecloud.io/apt-cheat-sheet/) The default package manager in UNIX
-    - [Install a package of a specific version](https://itslinuxfoss.com/install-specific-version-package-using-apt/#:~:text=To%20install%20a%20specific%20version%2C%20the%20below-mentioned%20syntax,installer%20to%20retrieve%20that%20version%20of%20the%20package.)
+    - Install a package of a specific version: [sudo apt-cache madison <packagename>; sudo apt install package=version -V](https://itslinuxfoss.com/install-specific-version-package-using-apt/#:~:text=To%20install%20a%20specific%20version%2C%20the%20below-mentioned%20syntax,installer%20to%20retrieve%20that%20version%20of%20the%20package.)
 - [Tools: CUDA (Official Linux Tutorial)](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html)<br>
 The official Linux tutorial is pretty long so I recorded the exact sequence of commands I ran on my workstation PC in order to get CUDA installed.
 `<ol>
