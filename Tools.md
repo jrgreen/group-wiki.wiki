@@ -37,8 +37,41 @@ The official Linux tutorial is pretty long so I recorded the exact sequence of c
 	<li>
 	nvcc --version (if you see something about the CUDA Compiler, it means you installed it)
 	</li>
+        <li> nvidia-smi (if this says "NVIDIA-SMI has failed because it couldn't communicate with the NVIDIA driver. Make sure that the latest NVIDIA driver is installed and running.", it means its broken)
+        </li>
+        <li> If you were unable to run nvidia-smi, try these commands to reinstall your nvidia driver:
+        </li>
+        
 </ol>'
 
+        ````
+        sudo apt-get remove --purge '^nvidia-.*'
+        sudo apt-get install ubuntu-desktop
+        sudo apt-get --purge remove "*cublas*" "cuda*"
+        sudo apt-get --purge remove "*nvidia*"
+        sudo add-apt-repository --remove ppa:graphics-drivers/ppa
+        sudo rm /etc/X11/xorg.conf
+        sudo apt autoremove
+        sudo reboot
+        Then you need to disable secure boot which is instructed below.
+        sudo ubuntu-drivers devices
+        sudo ubuntu-drivers autoinstall
+        sudo reboot
+        ````
+If it is said something like:
+````
+The following packages have unmet dependencies:
+ linux-modules-nvidia-525-5.19.0-32-generic : Depends: nvidia-kernel-common-525 (<= 525.78.01-1) but 525.85.12-0ubuntu1 is to be installed
+````
+Go to this link [Ubuntu Nvidia Kernel Problem](https://askubuntu.com/questions/1436506/how-to-resolve-unmet-dependencies-error-when-upgrading-depends-nvidia-kernel-c)
+
+* Disabling Secure Boot
+    * Restart computer and while it is restarting keep clicking F2 or Del or f12 until it enters the BIOs screen
+    * Find the Secure Boot Option and Disable it
+    * If it is greyed out, and you cant change it, then go to Security and set your Admin and User Password, see if it is not greyed out.
+    * If you still you cant click it, go to **Key Management** and **Delete PK**
+    * If you still cant click it, you need to find out how to disable Secure Boot
+    * Hit F10 and exit once you disabled Secure Boot 
 - [Tools: Cunumeric/Legate](https://developer.nvidia.com/blog/accelerating-python-applications-with-cunumeric-and-legate/)<br>
    A library in Python that makes all the numpy functions work faster.<br>
    Here are the exact commands I ran to get it to work:
