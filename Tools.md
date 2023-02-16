@@ -17,42 +17,37 @@
     - Install a package of a specific version: [sudo apt-cache madison <packagename>; sudo apt install package=version -V](https://itslinuxfoss.com/install-specific-version-package-using-apt/#:~:text=To%20install%20a%20specific%20version%2C%20the%20below-mentioned%20syntax,installer%20to%20retrieve%20that%20version%20of%20the%20package.)
 - [Tools: CUDA (Official Linux Tutorial)](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html)<br>
 The official Linux tutorial is pretty long so I recorded the exact sequence of commands I ran on my workstation PC in order to get CUDA installed.
-`<ol>
 
-	<li><a href="https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=22.04&target_type=deb_local">
-	</a></li>
-        ````
-        wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-ubuntu2204.pin
-        sudo mv cuda-ubuntu2204.pin /etc/apt/preferences.d/cuda-repository-pin-600
-        wget https://developer.download.nvidia.com/compute/cuda/12.0.1/local_installers/cuda-repo-ubuntu2204-12-0-local_12.0.1-525.85.12-1_amd64.deb
-        sudo dpkg -i cuda-repo-ubuntu2204-12-0-local_12.0.1-525.85.12-1_amd64.deb
-        sudo cp /var/cuda-repo-ubuntu2204-12-0-local/cuda-*-keyring.gpg /usr/share/keyrings/
-        sudo apt-get update
-        sudo apt-get -y install cuda
-        ````
 
-	<li><a href="https://ubuntu.pkgs.org/22.04/cuda-amd64/libnvidia-gl-450_450.216.04-0ubuntu1_amd64.deb.html#howto">
-	sudo apt-get update<br>
-	sudo apt-get install libnvidia-gl-450 (this part will give you an error)
-	</a></li>
+- [Downloading CUDA](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=22.04&target_type=deb_local)
+````
+wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-ubuntu2204.pin
+sudo mv cuda-ubuntu2204.pin /etc/apt/preferences.d/cuda-repository-pin-600
+wget https://developer.download.nvidia.com/compute/cuda/12.0.1/local_installers/cuda-repo-ubuntu2204-12-0-local_12.0.1-525.85.12-1_amd64.deb
+sudo dpkg -i cuda-repo-ubuntu2204-12-0-local_12.0.1-525.85.12-1_amd64.deb
+sudo cp /var/cuda-repo-ubuntu2204-12-0-local/cuda-*-keyring.gpg /usr/share/keyrings/
+sudo apt-get update
+sudo apt-get -y install cuda
+````
 
-	<li>sudo apt --fix-broken install</li>
 
-	<li>sudo apt-get install libnvidia-gl-450</li>
-
-	<li>sudo apt-get -y install cuda</li>
-	
-	<li>
-	nvcc --version (if you see something about the CUDA Compiler, it means you installed it)
-	</li>
-        <li> nvidia-smi (if this says "NVIDIA-SMI has failed because it couldn't communicate with the NVIDIA driver. Make sure that the latest NVIDIA driver is installed and running.", it means its broken)
-        </li>
-        <li> If you were unable to run nvidia-smi, try these commands to reinstall your nvidia driver:
-        </li>
+- [Installing a Dependency libnvidia](https://ubuntu.pkgs.org/22.04/cuda-amd64/libnvidia-gl-450_450.216.04-0ubuntu1_amd64.deb.html#howto)
+````
+sudo apt-get update
+sudo apt-get install libnvidia-gl-450 (this part will give you an error)
+sudo apt --fix-broken install</li>
+sudo apt-get install libnvidia-gl-450</li>
+sudo apt-get -y install cuda</li>
+nvcc --version (if you see something about the CUDA Compiler, it means you installed it)
+nvidia-smi
+````
         
-</ol>'
+         If you were unable to run nvidia-smi, try these commands to reinstall your nvidia driver:
+        
+        
 
-        ````
+
+````
         sudo apt-get remove --purge '^nvidia-.*'
         sudo apt-get install ubuntu-desktop
         sudo apt-get --purge remove "*cublas*" "cuda*"
@@ -65,7 +60,7 @@ The official Linux tutorial is pretty long so I recorded the exact sequence of c
         sudo ubuntu-drivers devices
         sudo ubuntu-drivers autoinstall
         sudo reboot
-        ````
+````
 If it is said something like:
 ````
 The following packages have unmet dependencies:
