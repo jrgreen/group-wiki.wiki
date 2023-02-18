@@ -19,23 +19,26 @@
 The official Linux tutorial is pretty long so I recorded the exact sequence of commands I ran on my workstation PC in order to get CUDA installed.
 
 
-- [Installing CUDA](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=22.04&target_type=deb_local)
+- [Installing CUDA - Follow directions at this link](https://developer.nvidia.com/cuda-downloads)
+     [After install, you will need to find the location of the cuda folder](https://stackoverflow.com/questions/9727688/how-to-get-the-cuda-version): 
+     ```` 
+     locate cuda | grep /cuda$     
      ````
-     wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-ubuntu2204.pin
-     sudo mv cuda-ubuntu2204.pin /etc/apt/preferences.d/cuda-repository-pin-600
-     wget https://developer.download.nvidia.com/compute/cuda/12.0.1/local_installers/cuda-repo-ubuntu2204-12-0-local_12.0.1-525.85.12-1_amd64.deb
-     sudo dpkg -i cuda-repo-ubuntu2204-12-0-local_12.0.1-525.85.12-1_amd64.deb
-     sudo cp /var/cuda-repo-ubuntu2204-12-0-local/cuda-*-keyring.gpg /usr/share/keyrings/
-     sudo apt-get update
-     sudo apt-get -y install cuda
+     In my case, my cuda was installed at this folder
+     ````     
+     /usr/local/cuda-12.0/bin
+     ````     
+     Then I will need to change the environment variable PATH to point to that folder.
+     ````
      nano ~/.bashrc (will open up an editor)
      Add these two export lines to bottom of the file:
      export PATH=/usr/local/cuda-12.0/bin${PATH:+:${PATH}}
      export LD_LIBRARY_PATH=/usr/local/cuda-12.0/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
      (Click Control O and Control X to exit the editor and return to command line)
      sudo reboot
+     (While your computer is turning on get your PC into BIOs screen by clicking F2 or Del or F12 really fast and then follow Disabling Secure Boot isntructions below)
      nvcc --version (if it shows CUDA 12.0 or something like it, it worked)
-     nvidia-smi (if it shows a table of your processor info it worked)
+     nvidia-smi (if it shows a table of your processor info it worked, otherwise try Reinstalling or see Versioning Issues)
      ````
 - Uninstalling CUDA: You may want to uninstall/reinstall if you run into errors during the install.  Here is the code to do a complete uninstall:
      ````
@@ -44,6 +47,18 @@ The official Linux tutorial is pretty long so I recorded the exact sequence of c
      ````
      - If a reinstall did not work, you may want to disable secure boot.
 
+- Nvidia Driver Versioning Issues
+     [If you encountered nvidia-smi error try following instructions from this link](https://www.murhabazi.com/install-nvidia-driver)
+     ````
+     sudo apt-get purge nvidia-*
+     sudo apt-get update
+     sudo apt-get autoremove
+     apt search nvidia-driver
+     sudo apt install libnvidia-common-470
+     sudo apt install libnvidia-gl-470
+     sudo apt install nvidia-driver-470
+     nvidia-smi (should show your driver info instead of error)
+     ````
 * Disabling Secure Boot
     * Restart computer and while it is restarting keep clicking F2 or Del or f12 until it enters the BIOs screen
     * Find the Secure Boot Option and Disable it
@@ -60,6 +75,13 @@ The official Linux tutorial is pretty long so I recorded the exact sequence of c
     - If that does not work, create a new environment just for CuPy:
     ````
     conda create -n my_cupy_environment -c conda-forge numpy cupy     
+    ````
+    If you prefer just using Python no Anaconda, you need to 
+    1. Identify your nvidia driver verrsion
+    2. Install the Cupy version matching that driver version   
+    ````
+    nvidia-smi (to get your CUDA Version: 11.04 that was mine)
+    pip install cupy-cuda11x
     ````
     - Then in a Python script you can use the power of GPU to do matrix computations (e.g. Matrix Multiplication)
     ````
