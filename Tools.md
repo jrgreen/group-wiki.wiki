@@ -20,6 +20,7 @@ The official Linux tutorial is pretty long so I recorded the exact sequence of c
 
 
 - [Installing CUDA - Follow directions at this link](https://developer.nvidia.com/cuda-downloads)
+
      [After install, you will need to find the location of the cuda folder](https://stackoverflow.com/questions/9727688/how-to-get-the-cuda-version): 
      ```` 
      locate cuda | grep /cuda$     
