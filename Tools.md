@@ -48,6 +48,18 @@ The official Linux tutorial is pretty long so I recorded the exact sequence of c
      ````
      - If a reinstall did not work, you may want to disable secure boot.
 
+- [Installing and Managing Multiple CUDA Versions](https://wiki.cs.umd.edu/gamma/view/Installing_multiple_versions_of_cuda_in_a_machine#:~:text=Installing%20multiple%20versions%20of%20cuda%20in%20a%20machine,version%2010.2.%20...%203%20Switching%20between%20the%20versions)
+     - In case that page is no longer available here are the commands (if you are trying to install CUDA 11.7):
+     - Select your desired version ( in my example I pick CUDA 11.7) from this [CUDA Toolkit Archive](https://developer.nvidia.com/cuda-toolkit-archive), so i chose Linux>>x86_64>>Ubuntu>>22.04>>runfile(local)>>Follow those commands remember the name of file
+     - Assuming you picked CUDA 11.7 , and ran those commands,  now change in your ~/.bashrc file, to the version you just downloaded
+     ````
+     export PATH="/usr/local/cuda-11.7/bin:$PATH"
+     export LD_LIBRARY_PATH="/usr/local/cuda-11.7/lib64:$LD_LIBRARY_PATH"
+     ````
+     - run 
+     ````
+     source ~/.bashrc
+     ````
 - Nvidia Driver Versioning Issues
      [If you encountered nvidia-smi error try following instructions from this link](https://www.murhabazi.com/install-nvidia-driver)
      ````
@@ -105,3 +117,6 @@ The official Linux tutorial is pretty long so I recorded the exact sequence of c
 	<li><a href="https://github.com/nv-legate/cunumeric/issues">Ask a Question on Cunumeric Issues Page</a></li>
         
 </ol>`
+-[Tools: PyTorch is a Python library that runs matrix and tensor operations on GPUs.  A viable alternative for other Linear Algebra GPU libraries](https://pytorch.org/get-started/locally/#windows-verification)
+    - Make sure you have Cuda Toolkit 11.7 installed
+    - See the above tutorial for installing multiply Cuda Toolkit Versions
