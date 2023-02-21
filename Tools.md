@@ -117,3 +117,5 @@ The official Linux tutorial is pretty long so I recorded the exact sequence of c
 - [Tools: PyTorch is a Python library that runs matrix and tensor operations on GPUs.  A viable alternative for other Linear Algebra GPU libraries](https://pytorch.org/get-started/locally/#windows-verification)
     - Make sure you have Cuda Toolkit 11.7 installed
     - See the above tutorial for installing multiply Cuda Toolkit Versions
+    - [Timing the PyTorch Performance](https://discuss.pytorch.org/t/how-to-measure-time-in-pytorch/26964/6)
+    - [CUDA Events Help Time How fast PyTorch is](https://pytorch.org/docs/stable/generated/torch.cuda.Event.html)
