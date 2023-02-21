@@ -105,18 +105,15 @@ The official Linux tutorial is pretty long so I recorded the exact sequence of c
     with cp.cuda.Device(0): #use the first GPU you have
         C=A@B #perform matrix multiplication with your GPU   
     ````
-- [Tools: Cunumeric/Legate](https://developer.nvidia.com/blog/accelerating-python-applications-with-cunumeric-and-legate/)<br>
-   A library in Python that makes all the numpy functions work faster.<br>
-   Here are the exact commands I ran to get it to work:
-`<ol>
-        <li><a href="https://github.com/nv-legate/cunumeric">The Cunumeric Repo Link</a></li>
-	In your terminal, create a new environment with any name you want (I called it simulations just replace that word with your desired new environment name) and include the packages numpy, legate and cunumeric:
+- [Tools: Cunumeric/Legate](https://developer.nvidia.com/blog/accelerating-python-applications-with-cunumeric-and-legate/)
+   -A library in Python that makes all the numpy functions work faster.<br>
+   -Here are the exact commands I ran to get it to work:
+
+	- In your terminal, create a new environment with any name you want (I called it simulations just replace that word with your desired new environment name) and include the packages numpy, legate and cunumeric:
         ````
         conda create -n simulations -c nvidia -c conda-forge -c legate numpy cunumeric
         ````
-	<li><a href="https://github.com/nv-legate/cunumeric/issues">Ask a Question on Cunumeric Issues Page</a></li>
-        
-</ol>`
--[Tools: PyTorch is a Python library that runs matrix and tensor operations on GPUs.  A viable alternative for other Linear Algebra GPU libraries](https://pytorch.org/get-started/locally/#windows-verification)
+
+- [Tools: PyTorch is a Python library that runs matrix and tensor operations on GPUs.  A viable alternative for other Linear Algebra GPU libraries](https://pytorch.org/get-started/locally/#windows-verification)
     - Make sure you have Cuda Toolkit 11.7 installed
     - See the above tutorial for installing multiply Cuda Toolkit Versions
