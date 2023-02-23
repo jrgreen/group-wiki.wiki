@@ -45,7 +45,7 @@ The IT Research Computing group runs training sessions
   ````
   sudo systemctl status sshd
   ````
-3. If the server is running, skip this step.  If it was not running [try alternative commands to start server](https://www.cyberciti.biz/faq/howto-start-stop-ssh-server/):
+3. If the server is running, skip this step.  If it was not running [try **one** of the alternative commands to start server](https://www.cyberciti.biz/faq/howto-start-stop-ssh-server/):
   ````
   sudo systemctl start ssh
   sudo service ssh start
