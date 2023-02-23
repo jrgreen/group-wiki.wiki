@@ -63,3 +63,15 @@ The IT Research Computing group runs training sessions
   ````
   ssh 123.456.789.012
   ````
+
+### Opening Jupyter Notebooks when You are Remotely Connecting to Your Lab PC from Home
+1. Open a terminal/shell/command line and run the below command to start jupyter notebook on port 1234 (You can use this port, its not just an example)
+  ````
+  jupyter notebook --no-browser --port 1234
+  ````
+2. Open another terminal/shell/command line and type this
+  ````
+  ssh -N -f -L localhost:1234:localhost:1234 walter@158.121.122.173  #Replace the IP address with yours and also your username  
+  ````
+3. Go back to original terminal from step 1 and copy the link http://localhost:1234/? .... like in the picture below and paste in your browser
+![image](https://user-images.githubusercontent.com/32148858/220961872-b7db3724-9b1d-4f0e-b85e-d356823349dd.png)
