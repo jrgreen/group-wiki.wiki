@@ -34,3 +34,32 @@ Contact me about access to the group email list (<[green-theory-group@googlegrou
     - Copy Jason if there is a request that will need approval
 
 The IT Research Computing group runs training sessions
+
+### Accessing your Lab Computer from Home
+1. Download a package that lets you create a server on your lab computer
+  ````
+  sudo apt-get update
+  sudo apt-get install openssh-server
+  ````
+2. Use the new package to create a server on your lab computer and [check that the server is running](https://devconnected.com/how-to-install-and-enable-ssh-server-on-ubuntu-20-04/)
+  ````
+  sudo systemctl status sshd
+  ````
+3. If the server is running, skip this step.  If it was not running [try alternative commands to start server](https://www.cyberciti.biz/faq/howto-start-stop-ssh-server/):
+  ````
+  sudo systemctl start ssh
+  sudo service ssh start
+  sudo /etc/init.d/ssh start
+  ````
+4. Tell firewall to let people connect to your lab computer
+  ````
+  sudo ufw allow ssh
+  ````
+5. Get the IP Address of your Lab Computer
+  ````
+  hostname -I
+  ````
+6. On your home computer/laptop, enter the following command to connect to the IP Address of your lab computer ( I made up the one below 123.456.789.012)
+  ````
+  ssh 123.456.789.012
+  ````
