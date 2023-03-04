@@ -26,6 +26,10 @@ If you are an international visitor, you should also plan on checking in with th
 
 Contact me about access to the group email list (<[green-theory-group@googlegroups.com](mailto:green-theory-group@googlegroups.com)>), the group calendar, mattermost (for research communication), and Zotero.
 
+## Information for postdoctoral researchers
+
+The [Boston Postdocs Association](https://bostonpostdocs.org/) has useful information on housing, events, etc.
+
 ## HPC setup
 
 - On campus, there are two [clusters](https://www.umb.edu/rc/hpc): chimera and gibbs
