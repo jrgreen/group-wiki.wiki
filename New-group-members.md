@@ -28,7 +28,7 @@ Contact me about access to the group email list (<[green-theory-group@googlegrou
 
 ## Information for postdoctoral researchers
 
-The [Boston Postdocs Association](https://bostonpostdocs.org/) has useful information on housing, events, etc.
+The [Boston Postdoctoral Association](https://bostonpostdocs.org/) has useful information on housing, events, etc.
 
 ## HPC setup
 
