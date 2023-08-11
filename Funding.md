@@ -13,6 +13,9 @@ Apply for extramural fellowship support
 - National Defense Science and Engineering Graduate (NDSEG) Fellowship Program
     - Applications are due in early November
     - For applications and instructions, go to: http://ndseg.sysplus.com/
+- NVIDIA Graduate Fellowship Program
+    - Applications are due beginning of September
+    - For applications and instructions, go to: https://research.nvidia.com/graduate-fellowships
 
 Search for other funding opportunities:
 - [Grants.gov](https://www.grants.gov/) [Community of Science (COS)](http://www.cos.com/#/)
