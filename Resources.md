@@ -66,12 +66,11 @@ Conclude the paper
 - Whitesides’ group ([pdf](https://github.com/s/Whitesides_writing_res_paper.pdf))
 - [Weitz Lab](https://weitzlab.seas.harvard.edu/files/weitzlab/files/131.5_weitzlab_guide_to_good_paper_writing_10-2012.pdf) ([pdf](https://github.com/s/1315_weitzlab_guide_to_good_paper_writing_10-2012.pdf))
 
-### Gibbs
-- [Sample Job Script](https://www.umb.edu/rc/hpc/gibbs/gibbs_scripts)
-- To specify job script to run on a particular node, in Job Script (the .sh file) add this directive: <br>
-#SBATCH --nodelist=node_name (e.g. #SBATCH --nodelist=gibbs16)
-- To specify job script to run with a particular partition add this directive to the Job Script (the .sh file): <br>
-#SBATCH --gres=gpu:partition_name:number_of_GPUS (e.g. #SBATCH --gres=gpu:GTX980:4)
-- To list all nodes, node names and their statuses run this command on the command line: sinfo
-- For other commands such as stopping jobs or analyzing past jobs see [University of Colorado Boulder's Page on Slurm Commands](https://curc.readthedocs.io/en/latest/running-jobs/slurm-commands.html)
-- Gibbs uses Slurm to manage the GPUs, if your problem is not solved with the above advice, try searching for your problem with a keyword of Slurm on Stack Overflow or Google.
+### Gibbs/ Chimera (Slurm)
+- [Gibbs Sample Job Script](https://www.umb.edu/rc/hpc/gibbs/gibbs_scripts)
+- [Chimera Sample Job Script](https://www.umb.edu/rc/hpc/chimera-scripts/)
+- Gibbs and Chimera use Slurm which is a commonly used job managing system.  Look at [summary of all the Slurm commands](https://slurm.schedmd.com/pdfs/summary.pdf)
+- To look at the details of your job while it is running, write this command in command line: `scontrol show job <jobid>`
+- To look at the details of your job after it has finished running (or failed due to error), write this command in command line: `sacct -j <jobid>`
+- To run on a particular node, put this in the Job Script (the .sh file): `#SBATCH --nodelist=node_name (e.g. #SBATCH --nodelist=gibbs16)`
+- To run with a particular partition, put this in the Job Script (the .sh file):`#SBATCH --gres=gpu:partition_name:number_of_GPUS (e.g. #SBATCH --gres=gpu:GTX980:4)`
